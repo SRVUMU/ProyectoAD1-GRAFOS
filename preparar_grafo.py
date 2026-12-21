@@ -7,7 +7,7 @@ from pathlib import Path
 import pandas as pd
 
 URL_GTFS_POR_DEFECTO = (
-    None  # Pon aquí la URL directa del .zip GTFS si disponéis de ella
+    None  
 )
 
 
